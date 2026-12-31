@@ -93,3 +93,16 @@ Akshay V
 Project: Customer Retention Analytics
 
 Internship: Unified Mentor
+📊 Power BI Dashboard
+
+The interactive Customer Retention Analytics dashboard was developed using Microsoft Power BI.
+
+Dashboard Features:
+
+- Customer retention and churn KPIs
+- Customer demographics analysis
+- Geographical customer analysis
+- Product and account analysis
+- Interactive charts and filters
+
+Power BI Report: "View Dashboard" (https://app.powerbi.com/links/_KTnvEWx9N?ctid=7ce3ab11-7ef4-4221-8058-97761f65b97e&pbi_source=linkShare)
